@@ -2,7 +2,7 @@ Welcome to the cs490-ICP2 wiki!
 
 
 **TASK #1 (HTML) DOCUMENTATION:**
-https://docs.google.com/document/d/1qePDfoYPdhqkLVHxYmpX2dNLkjDiGAzGsauGfRnW2Zo/edit?usp=sharing
+https://docs.google.com/document/d/1akO35q3Ltl7NDMpBaQoumSfCHaOhxagr6Dz-p1bu9aM/edit?usp=sharing
 
 **TASK#2 (GOOGLE PAGE) DOCUMENTATION:**
 https://docs.google.com/document/d/1qePDfoYPdhqkLVHxYmpX2dNLkjDiGAzGsauGfRnW2Zo/edit?usp=sharing
